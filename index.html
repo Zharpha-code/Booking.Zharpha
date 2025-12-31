@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zharpha - Book a Session</title>
+    <script src="https://plugin.planovin.com/planovin-component-starter.js"></script>
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        .loading-container {
+            width: 100%; 
+            padding: 100px 14px; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 16px; 
+            align-items: center; 
+            justify-content: center;
+            color: #4a4a4a;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <planovin-component
+            url="zharpha"
+            date-type="list"
+            service-id=""
+            servant-id=""
+            order-bag-display="SHOW"
+            order-bag-show-place="RIGHT"
+            start-with-servants="FALSE"         
+            view-mode=""
+            show-reservations-list="SHOW"
+            payment-return-url=""
+            show-reserved="HIDE"
+            show-language="HIDE"
+            show-timezone="HIDE"
+            language="fa"
+            timezone="Asia/Tehran"
+            multiple-reservation="FALSE"
+            time-limit="FALSE"
+            category-id="">
+            
+            <div class="loading-container">
+                <span>در انتظار بارگزاری سیستم نوبت‌دهی...</span>
+            </div>
+            
+        </planovin-component>    
+    </div>
+</body>
+</html>
